@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-space: 'Space Grotesk', sans-serif;
+
+  --bg:       #0C0C14;
+  --surface:  #12121E;
+  --border:   #1E1E30;
+  --text-1:   #E2E2F0;
+  --text-2:   #6060A0;
+  --accent-a: #F97316;
+  --accent-b: #22D3EE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-space);
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text-1);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
